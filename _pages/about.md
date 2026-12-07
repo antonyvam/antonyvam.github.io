@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Royal Society Industry Fellow at the <a href='https://www.imperial.ac.uk/design-engineering/'>Dyson School of Design Engineering at Imperial College London</a> and R&D Lead Scientist of <a href='https://www.finden.co.uk/'>Finden Ltd</a>
+subtitle: Incoming Lecturer in Chemical Engineering at the <a href='https://www.sems.qmul.ac.uk/'>School of Engineering and Materials Science at Queen Mary University of London
 
 profile:
   align: right
@@ -24,7 +24,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a research engineer and applied scientist developing machine learning methods for scientific data.
+I am a research engineer and applied scientist developing machine learning methods for scientific data. Previously in my career I was a Royal Society Industry Fellow at the <a href='https://www.imperial.ac.uk/design-engineering/'>Dyson School of Design Engineering at Imperial College London</a> and R&D Lead Scientist of <a href='https://www.finden.co.uk/'>Finden Ltd</a>.
 
 I am the creator and lead developer of [nDTomo](https://github.com/antonyvam/nDTomo), an open-source platform for chemical imaging and tomography, and of the [Battery Imaging Library (BIL)](https://www.batteryimaginglibrary.com/), the first open-access, multi-modal and multi-length scale imaging resource for battery research.
 
